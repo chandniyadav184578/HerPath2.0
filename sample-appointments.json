@@ -1,0 +1,19 @@
+{
+ "_about": "Fictional sample after-visit notes.",
+ "visits": [
+  {
+   "id": "seed-v1",
+   "daysAgo": 40,
+   "top": "Cramps getting worse over two cycles and disturbed sleep. Suggested keeping a symptom diary for two more cycles.",
+   "tests": "Possible blood test if symptoms continue",
+   "nextInDays": 10
+  },
+  {
+   "id": "seed-v2",
+   "daysAgo": 118,
+   "top": "Routine check-up. No new concerns raised at the time.",
+   "tests": "",
+   "nextInDays": null
+  }
+ ]
+}

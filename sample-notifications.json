@@ -1,0 +1,37 @@
+{
+ "_about": "Fictional sample notifications.",
+ "notifs": [
+  {
+   "id": "seed-n1",
+   "hoursAgo": 50,
+   "title": "Entry saved",
+   "body": "Lower abdominal pain was saved to this browser.",
+   "kind": "success",
+   "read": false
+  },
+  {
+   "id": "seed-n2",
+   "hoursAgo": 26,
+   "title": "Follow-up visit noted",
+   "body": "A follow-up visit is listed in your appointment notes. Review your summary before you go.",
+   "kind": "info",
+   "read": false
+  },
+  {
+   "id": "seed-n3",
+   "hoursAgo": 216,
+   "title": "Gentle reminder",
+   "body": "You chose to be reminded. It had been 7 days since your previous entry.",
+   "kind": "reminder",
+   "read": true
+  },
+  {
+   "id": "seed-n4",
+   "hoursAgo": 600,
+   "title": "Welcome to HERPATH",
+   "body": "Record how you feel, spot changes over time and prepare for appointments.",
+   "kind": "info",
+   "read": true
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "_about": "Fictional demonstration profile. Not real personal or medical information.",
+ "profile": {
+  "name": "Aanya Rao"
+ },
+ "passport": {
+  "info": {
+   "blood": "O+",
+   "allergies": "Penicillin",
+   "meds": "Over-the-counter pain relief as needed",
+   "conds": "Period pain (self-reported)",
+   "vacc": "HPV series completed",
+   "ecn": "Meera Rao (sister)",
+   "ecp": "+91 90000 00000"
+  }
+ },
+ "preparation": {
+  "concern": "Period pain has become stronger over the last two cycles and is disturbing my sleep.",
+  "summary": "Cramps now start on day 1 and can last several hours. I have also had more broken sleep and low energy in the days before my period.",
+  "questions": [
+   "Could we discuss how long these symptoms have been occurring?",
+   "What should I record or bring to a follow-up appointment?",
+   "What should I do if my symptoms change before my next appointment?"
+  ],
+  "days": 90,
+  "sel": {
+   "health": true,
+   "name": true
+  }
+ },
+ "library": {
+  "read": [
+   "pp",
+   "prep",
+   "desc"
+  ],
+  "bookmarks": [
+   "pp",
+   "tl"
+  ]
+ }
+}
