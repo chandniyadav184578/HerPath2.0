@@ -1,0 +1,4 @@
+.env
+vault/
+blockchain/node_modules/
+.env.txt
